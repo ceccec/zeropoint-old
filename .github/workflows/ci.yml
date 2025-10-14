@@ -62,7 +62,7 @@ jobs:
           ruby-version: '3.2'
           bundler-cache: true
       - name: Install Node.js (for JS/CSS tools)
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v6
         with:
           node-version: '20'
       - name: Install dependencies
